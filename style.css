@@ -1,0 +1,159 @@
+/* General Body Styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+main {
+    width: 100%;
+    max-width: 1200px;
+    background: #ffffff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h1 {
+    color: #2c3e50;
+    margin-bottom: 2rem;
+}
+
+/* Controls and Buttons */
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    margin-bottom: 2rem;
+    flex-wrap: wrap;
+}
+
+.control-group h3 {
+    margin-bottom: 1rem;
+    color: #34495e;
+    font-weight: 500;
+}
+
+.task-buttons, .staff-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    color: white;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.task-buttons button {
+    background-color: #3498db;
+}
+.task-buttons button:hover {
+    background-color: #2980b9;
+}
+
+/* Staff-specific button colors */
+#Kamil { background-color: #2ecc71; }
+#Bishara { background-color: #9b59b6; }
+#Luai { background-color: #f1c40f; color: #333; }
+
+#Kamil:hover { background-color: #27ae60; }
+#Bishara:hover { background-color: #8e44ad; }
+#Luai:hover { background-color: #f39c12; }
+
+
+/* Schedule Table */
+#schedule {
+    overflow-x: auto; /* For responsiveness on small screens */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 auto;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+th, td {
+    padding: 15px;
+    border: 1px solid #ddd;
+    text-align: center;
+    min-width: 120px;
+}
+
+th {
+    background-color: #ecf0f1;
+    color: #2c3e50;
+    font-weight: 700;
+}
+
+td:first-child {
+    background-color: #7a7b7b;
+    font-weight: 500;
+    text-align: left;
+}
+
+/* JS-driven classes for cell styling */
+td {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #fff;
+    transition: background-color 0.3s;
+}
+
+.cell-kamil { background-color: #2ecc71; }
+.cell-bishara { background-color: #9b59b6; }
+.cell-luai { background-color: #f1c40f; color: #333; }
+
+/* Highlight for the currently selected cell */
+.selected {
+    outline: 3px solid #3498db;
+    outline-offset: -3px;
+    box-shadow: inset 0 0 15px rgba(52, 152, 219, 0.3);
+}
+
+/* Print Button */
+#printButton {
+    background-color: #e74c3c;
+    margin-top: 2rem;
+}
+
+#printButton:hover {
+    background-color: #c0392b;
+}
+
+/* Print-specific Styles */
+@media print {
+    body {
+        background-color: #fff;
+        padding: 0;
+    }
+    main {
+        box-shadow: none;
+        padding: 0;
+    }
+    .controls, #printButton, h1 {
+        display: none;
+    }
+    table, th, td {
+        border: 1px solid #333;
+    }
+}

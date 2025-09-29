@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Chore Schedule</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main>
+        <h1>Weekly Chore Schedule</h1>
+
+        <div class="controls">
+            <div class="control-group">
+                <h3>1. Select a Task Row</h3>
+                <div class="task-buttons">
+                    <button id="morningShift">Load Dishwasher</button>
+                    <button id="eveningShift">Unload Dishwasher</button>
+                    <button id="nightShift">Table & Floors</button>
+                </div>
+            </div>
+            <div class="control-group">
+                <h3>2. Assign a Person</h3>
+                <div class="staff-buttons">
+                    <button id="Kamil">Kamil</button>
+                    <button id="Bishara">Bishara</button>
+                    <button id="Luai">Luai</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="schedule">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Time / Day</th>
+                        <th>Sunday <br> 1</th>
+                        <th>Monday <br> 2</th>
+                        <th>Tuesday <br> 3</th>
+                        <th>Wednesday <br> 4</th>
+                        <th>Thursday <br> 5</th>
+                        <th>Friday <br> 6</th>
+                        <th>Saturday <br> 7</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Load The Dishwasher</td>
+                        <td id="1"></td>
+                        <td id="2"></td>
+                        <td id="3"></td>
+                        <td id="4"></td>
+                        <td id="5"></td>
+                        <td id="6"></td>
+                        <td id="7"></td>
+                    </tr>
+                    <tr>
+                        <td>Unload The Dishwasher</td>
+                        <td id="8"></td>
+                        <td id="9"></td>
+                        <td id="10"></td>
+                        <td id="11"></td>
+                        <td id="12"></td>
+                        <td id="13"></td>
+                        <td id="14"></td>
+                    </tr>
+                    <tr>
+                        <td>Dining Table & Floors</td>
+                        <td id="15"></td>
+                        <td id="16"></td>
+                        <td id="17"></td>
+                        <td id="18"></td>
+                        <td id="19"></td>
+                        <td id="20"></td>
+                        <td id="21"></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        
+        <button id="printButton">Print Schedule</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
